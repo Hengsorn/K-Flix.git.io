@@ -1,0 +1,6 @@
+{
+  "name": "K-Flix",
+  "description": "An immersive, beautifully animated streaming platform for Korean dramas and movies with interactive lists, category filters, and detailed show modals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
